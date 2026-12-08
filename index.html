@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Co. – Find a home that fits</title>
+<meta name="description" content="Hearth & Co. is a real estate platform with property listings, filters, galleries and trusted agents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- Reusable house drawing used by property cards -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="house" viewBox="0 0 120 90"><path d="M10 48 60 8l50 40h-12v34H22V48z" fill="rgba(0,0,0,.35)"/><path d="M46 82V56h28v26z" fill="rgba(255,255,255,.35)"/><rect x="30" y="52" width="10" height="10" fill="rgba(255,235,190,.8)"/><rect x="80" y="52" width="10" height="10" fill="rgba(255,235,190,.8)"/></symbol>
+</svg>
+
+<header class="site-header">
+  <a class="brand" href="#home">
+    <svg viewBox="0 0 32 32" width="28" height="28" role="img" aria-label="Hearth and Co logo"><path d="M4 16 16 5l12 11v11H4z" fill="none" stroke="#d9b88f" stroke-width="2" stroke-linejoin="round"/><path d="M13 27v-8h6v8" fill="#9bb59a"/></svg>
+    <span>Hearth &amp; Co.</span>
+  </a>
+  <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+  <label for="menu-toggle" class="burger" aria-hidden="true"><span></span></label>
+  <nav aria-label="Primary">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#listings">Listings</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#agents">Agents</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn-sand" href="#contact">Book a visit</a>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Find a home that feels like yours.</h1>
+      <p>Verified listings, honest pricing and agents who actually pick up the phone.</p>
+    </div>
+    <form class="search" action="#" aria-label="Search properties">
+      <div><label for="loc">Location</label><input id="loc" type="text" placeholder="e.g. Gurugram"></div>
+      <div><label for="type">Type</label><select id="type"><option>Any</option><option>Apartment</option><option>Villa</option><option>Plot</option></select></div>
+      <div><label for="beds">Bedrooms</label><select id="beds"><option>Any</option><option>1</option><option>2</option><option>3+</option></select></div>
+      <button class="btn btn-sand" type="submit">Search</button>
+    </form>
+  </section>
+
+  <section class="section" aria-labelledby="st-h">
+    <h2 class="sr" id="st-h">Hearth and Co in numbers</h2>
+    <ul class="grid stats">
+      <li><strong>1,200+</strong><span>Homes sold</span></li>
+      <li><strong>350</strong><span>Live listings</span></li>
+      <li><strong>15 yrs</strong><span>In the market</span></li>
+      <li><strong>30</strong><span>Expert agents</span></li>
+    </ul>
+  </section>
+
+  <section class="section listings" id="listings" aria-labelledby="ls-h">
+    <aside class="filters" aria-label="Filter properties">
+      <h2 id="ls-h">Filters</h2>
+      <form action="#">
+        <fieldset><legend>Property type</legend>
+          <label><input type="checkbox" checked> Apartment</label>
+          <label><input type="checkbox"> Villa</label>
+          <label><input type="checkbox"> Plot</label>
+        </fieldset>
+        <fieldset><legend>Budget</legend>
+          <label><input type="radio" name="p" checked> Under ₹50 L</label>
+          <label><input type="radio" name="p"> ₹50 L – ₹1 Cr</label>
+          <label><input type="radio" name="p"> Above ₹1 Cr</label>
+        </fieldset>
+        <label for="fbeds">Bedrooms</label>
+        <select id="fbeds"><option>Any</option><option>1 BHK</option><option>2 BHK</option><option>3 BHK</option></select>
+        <button class="btn btn-sand" type="submit">Apply filters</button>
+      </form>
+    </aside>
+
+    <div class="results">
+      <h2>Latest properties</h2>
+      <div class="grid cards">
+        <article class="card">
+          <div class="pic p1" role="img" aria-label="Illustration of a two-storey family house"><svg><use href="#house"/></svg><span class="tag">For sale</span></div>
+          <div class="card-body"><h3>Maple Residence</h3><p class="muted">Sector 56, Gurugram</p><p class="meta">3 Beds · 2 Baths · 1,650 sq ft</p><p class="price">₹1.45 Cr</p></div>
+        </article>
+        <article class="card">
+          <div class="pic p2" role="img" aria-label="Illustration of a modern apartment building"><svg><use href="#house"/></svg><span class="tag">For rent</span></div>
+          <div class="card-body"><h3>Skyline Apartment</h3><p class="muted">Golf Course Road</p><p class="meta">2 Beds · 2 Baths · 1,100 sq ft</p><p class="price">₹48,000/mo</p></div>
+        </article>
+        <article class="card">
+          <div class="pic p3" role="img" aria-label="Illustration of a garden villa at dusk"><svg><use href="#house"/></svg><span class="tag">For sale</span></div>
+          <div class="card-body"><h3>Olive Garden Villa</h3><p class="muted">Sohna Road</p><p class="meta">4 Beds · 4 Baths · 3,200 sq ft</p><p class="price">₹3.2 Cr</p></div>
+        </article>
+        <article class="card">
+          <div class="pic p4" role="img" aria-label="Illustration of a cosy studio home"><svg><use href="#house"/></svg><span class="tag">For rent</span></div>
+          <div class="card-body"><h3>Cedar Studio</h3><p class="muted">Palwal Road</p><p class="meta">1 Bed · 1 Bath · 520 sq ft</p><p class="price">₹16,500/mo</p></div>
+        </article>
+        <article class="card">
+          <div class="pic p5" role="img" aria-label="Illustration of a townhouse at sunrise"><svg><use href="#house"/></svg><span class="tag">For sale</span></div>
+          <div class="card-body"><h3>Dawn Townhouse</h3><p class="muted">Faridabad</p><p class="meta">3 Beds · 3 Baths · 1,900 sq ft</p><p class="price">₹92 Lakh</p></div>
+        </article>
+        <article class="card">
+          <div class="pic p6" role="img" aria-label="Illustration of a hilltop cottage"><svg><use href="#house"/></svg><span class="tag">For sale</span></div>
+          <div class="card-body"><h3>Hilltop Cottage</h3><p class="muted">Kasauli</p><p class="meta">2 Beds · 2 Baths · 1,300 sq ft</p><p class="price">₹78 Lakh</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery" aria-labelledby="gl-h">
+    <h2 id="gl-h">Inside Maple Residence</h2>
+    <p class="lead">A quick tour of the rooms buyers love most.</p>
+    <div class="gallery">
+      <figure class="g1"><div class="shot s1" role="img" aria-label="Bright living room with large windows"></div><figcaption>Living room</figcaption></figure>
+      <figure class="g2"><div class="shot s2" role="img" aria-label="Modern kitchen with island"></div><figcaption>Kitchen</figcaption></figure>
+      <figure class="g3"><div class="shot s3" role="img" aria-label="Quiet master bedroom"></div><figcaption>Master bedroom</figcaption></figure>
+      <figure class="g4"><div class="shot s4" role="img" aria-label="Private garden terrace"></div><figcaption>Garden terrace</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section" id="agents" aria-labelledby="ag-h">
+    <h2 id="ag-h">Meet our agents</h2>
+    <div class="grid agents">
+      <article class="agent"><div class="avatar">JC</div><h3>John Carter</h3><p class="role">Senior agent</p><p class="muted">10+ years in luxury properties.</p><a href="tel:+911234567801">+91 12345 67801</a></article>
+      <article class="agent"><div class="avatar">ES</div><h3>Emily Stone</h3><p class="role">Property specialist</p><p class="muted">Expert in family homes and apartments.</p><a href="tel:+911234567802">+91 12345 67802</a></article>
+      <article class="agent"><div class="avatar">ML</div><h3>Michael Lee</h3><p class="role">Commercial expert</p><p class="muted">Specialist in commercial and investment plots.</p><a href="tel:+911234567803">+91 12345 67803</a></article>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="ct-h">
+    <h2 id="ct-h">Book a viewing</h2>
+    <form class="form" action="#" method="post">
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" placeholder="Aarav Sharma" required>
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" required>
+      <label for="prop">Property</label>
+      <select id="prop" name="prop"><option>Maple Residence</option><option>Skyline Apartment</option><option>Olive Garden Villa</option><option>Cedar Studio</option></select>
+      <label for="msg">Message</label>
+      <textarea id="msg" name="msg" rows="4" placeholder="Preferred day and time for the visit"></textarea>
+      <button class="btn btn-sand" type="submit">Request visit</button>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="brand"><span>Hearth &amp; Co.</span></p>
+  <ul class="foot-links">
+    <li><a href="mailto:hello@hearth.example">hello@hearth.example</a></li>
+    <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+    <li><a href="#listings">Listings</a></li>
+  </ul>
+  <ul class="social">
+    <li><a href="#" aria-label="Hearth on Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+    <li><a href="#" aria-label="Hearth on Facebook"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M14 8V6c0-1 .3-1.500 1.500-1.500H17V1h-3c-3 0-4.500 2-4.500 4.500V8H7v3.500h2.500V22H14V11.500h2.800L17 8z"/></svg></a></li>
+    <li><a href="#" aria-label="Hearth on LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4 9h4v12H4zM6 3a2 2 0 110 4 2 2 0 010-4zm5 6h4v2c1-2 6-3 6 2v8h-4v-7c0-2-2-2-3 0v7h-3z"/></svg></a></li>
+  </ul>
+  <p class="muted">©️ 2026 Hearth &amp; Co. Student capstone project, sample data only.</p>
+</footer>
+</body>
+</html>
